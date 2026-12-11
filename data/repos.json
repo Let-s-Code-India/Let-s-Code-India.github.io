@@ -8,7 +8,7 @@
     "has_pages": false,
     "pages_url": "",
     "default_branch": "main",
-    "pushed_at": "2026-12-10T09:34:04Z",
+    "pushed_at": "2026-12-11T08:25:41Z",
     "topics": [
       "borrow-checker",
       "compiler",
@@ -91,7 +91,7 @@
     "has_pages": true,
     "pages_url": "https://let-s-code-india.github.io/",
     "default_branch": "main",
-    "pushed_at": "2026-12-10T02:59:28Z",
+    "pushed_at": "2026-12-10T22:40:14Z",
     "topics": [],
     "stargazers_count": 2,
     "fork": false,
@@ -150,6 +150,29 @@
       "open-source-project",
       "skill-marketplace",
       "supabase"
+    ],
+    "stargazers_count": 0,
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "shikhar-soc",
+    "description": "Open, parametric RISC-V CPU + GPU + NPU system-on-chip architecture with 128 GB unified memory. 3nm-class design target. Specs, RTL, verification and reports. Design-only, no silicon.",
+    "language": null,
+    "html_url": "https://github.com/Let-s-Code-India/shikhar-soc",
+    "homepage": "https://let-s-code-india.github.io",
+    "has_pages": false,
+    "pages_url": "",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T09:10:54Z",
+    "topics": [
+      "ai-accelerator",
+      "chip-design",
+      "let-s-code-india",
+      "open-hardware",
+      "open-source",
+      "risc-v",
+      "soc"
     ],
     "stargazers_count": 0,
     "fork": false,
