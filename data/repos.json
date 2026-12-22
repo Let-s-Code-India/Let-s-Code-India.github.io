@@ -91,7 +91,7 @@
     "has_pages": true,
     "pages_url": "https://let-s-code-india.github.io/",
     "default_branch": "main",
-    "pushed_at": "2026-12-21T15:16:53Z",
+    "pushed_at": "2026-12-22T00:33:57Z",
     "topics": [],
     "stargazers_count": 2,
     "fork": false,
@@ -152,6 +152,31 @@
       "supabase"
     ],
     "stargazers_count": 1,
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "WebMaster",
+    "description": "WebMaster is a pack of 25 specialist skills and one router for AI coding agents. It teaches an agent to plan, design, animate, build, secure, test and launch websites and web apps, and to prove each step with measurements instead of claims.",
+    "language": "Python",
+    "html_url": "https://github.com/Let-s-Code-India/WebMaster",
+    "homepage": "https://let-s-code-india.github.io/",
+    "has_pages": false,
+    "pages_url": "",
+    "default_branch": "main",
+    "pushed_at": "2026-12-22T08:53:59Z",
+    "topics": [
+      "ai-agents",
+      "ai-skills",
+      "automation",
+      "claude-code",
+      "developer-tools",
+      "frontend-engineering",
+      "mcp",
+      "ui-ux-design",
+      "web-development"
+    ],
+    "stargazers_count": 0,
     "fork": false,
     "archived": false
   }
