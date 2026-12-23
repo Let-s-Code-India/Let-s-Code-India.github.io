@@ -67,3 +67,7 @@ preserve the homepage contact section, retain the default GitHub Pages domain,
 keep the site framework-free, and run the local server to check your changes. Follow the
 [organization-wide contribution and conduct defaults](https://github.com/Let-s-Code-India/.github)
 for additional guidance.
+
+## Cloudflare
+
+The same files deploy to Cloudflare as static assets: connect this repository in Workers & Pages (no build command), or run `npx wrangler deploy`. See `UPGRADE_NOTES.md`.

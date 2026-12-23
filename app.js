@@ -156,9 +156,24 @@ async function loadRepos(forceRefresh = false) {
   }
 }
 
+function externalSite(repo) {
+  try {
+    const url = new URL(repo.homepage);
+    return url.protocol === 'https:' && url.hostname !== `${ORG.toLowerCase()}.github.io` ? url : null;
+  } catch (error) {
+    return null;
+  }
+}
+
+function platformName(host) {
+  const known = { 'pages.dev': 'Cloudflare', 'workers.dev': 'Cloudflare', 'vercel.app': 'Vercel', 'netlify.app': 'Netlify' };
+  const match = Object.keys(known).find((end) => host.endsWith(`.${end}`));
+  return match ? known[match] : host;
+}
+
 function renderWebsites(repos) {
   websiteList.replaceChildren();
-  const websiteRepos = repos.filter((repo) => repo.has_pages);
+  const websiteRepos = repos.filter((repo) => repo.has_pages || externalSite(repo));
   document.querySelector('#website-count').textContent = websiteRepos.length;
   setStatus(websitesStatus, '');
   websiteRepos.forEach((repo) => {
@@ -169,6 +184,11 @@ function renderWebsites(repos) {
     const link = card.querySelector('a');
     link.href = repo.pages_url || repo.homepage || `https://${ORG.toLowerCase()}.github.io/${encodeURIComponent(repo.name)}`;
     link.textContent = 'Visit live site ↗';
+    const external = externalSite(repo);
+    if (external) {
+      link.href = external.href;
+      link.textContent = `Visit on ${platformName(external.hostname)} ↗`;
+    }
     websiteList.appendChild(card);
   });
   websiteList.hidden = websiteRepos.length === 0;

@@ -1,0 +1,22 @@
+.progress{position:fixed;inset:0 0 auto;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;z-index:20}
+.hero-net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+.hero .orbit-art{z-index:1}
+.ring-one{animation:spin1 26s linear infinite}.ring-two{animation:spin2 34s linear infinite}
+@keyframes spin1{from{transform:rotate(-28deg) skewX(15deg)}to{transform:rotate(332deg) skewX(15deg)}}
+@keyframes spin2{from{transform:rotate(58deg) skewX(-17deg)}to{transform:rotate(-302deg) skewX(-17deg)}}
+.motion-toggle{position:absolute;right:14px;bottom:14px;z-index:2;font-size:12px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer}
+.hero.paused [class^="orbit-ring"]{animation-play-state:paused}
+.js .rise{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .rise.in{opacity:1;transform:none}
+nav a[aria-current="location"]{color:var(--ink);box-shadow:inset 0 -2px var(--red)}
+.platform-tag{display:block;margin:0 0 8px;font-size:12px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.ring-one,.ring-two{animation:none}.js .rise{opacity:1;transform:none}.motion-toggle{display:none}}
+[hidden]{display:none!important}
+.finder-open{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15;font-size:13px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);cursor:pointer}
+.finder{width:min(520px,92vw);padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink)}
+.finder::backdrop{background:rgba(23,21,29,.6)}
+.finder input{width:100%;padding:12px;font:inherit;background:transparent;color:inherit;border:1px solid var(--line);border-radius:8px}
+.finder a{display:block;padding:10px;border-radius:6px}.finder a:hover,.finder a:focus{outline:2px solid var(--violet)}
+#pulse-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px}
+.pulse-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.pulse-row i{display:block;flex-basis:100%;height:5px;background:var(--violet)}

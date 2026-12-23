@@ -54,6 +54,7 @@
       ]
     }
   </script>
+  <link rel="stylesheet" href="/upgrade.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -74,6 +75,7 @@
         <p class="nav-label">Open work</p>
         <a href="#websites">Websites <b id="website-count">—</b></a>
         <a href="#repositories">Repositories <b id="repo-count">—</b></a>
+        <a href="#platforms" data-platform-link hidden>Other platforms</a>
         <p class="nav-label">More</p>
         <a href="#freshness">Site updates</a>
         <a href="#contribute">Contribute</a>
@@ -139,6 +141,16 @@
         <p class="empty-message" id="repo-empty" hidden>No repositories match those filters. Try another search or language.</p>
       </section>
 
+      <section class="content-section" id="platforms" hidden>
+        <div class="section-heading"><p class="kicker">ALSO ONLINE</p><h2>Other platforms</h2><p>Projects hosted outside GitHub Pages.</p></div>
+        <div class="website-grid" id="platform-list"></div>
+      </section>
+
+      <section class="content-section" id="pulse" hidden>
+        <div class="section-heading"><h2>Project pulse</h2><p>Built from the public repository catalog.</p></div>
+        <div id="pulse-body"></div>
+      </section>
+
       <section class="content-section" id="freshness">
         <div class="section-heading"><p class="kicker">A LIVING CATALOG</p><h2>How this site stays fresh</h2><p>The directory is generated from public organization data, with project notes loaded only when requested.</p></div>
         <ol class="fresh-steps">
@@ -176,5 +188,6 @@
   <script src="/site.js" defer></script>
   <script src="/analytics.js" defer></script>
   <script src="/app.js" defer></script>
+  <script src="/upgrade.js" defer></script>
 </body>
 </html>
