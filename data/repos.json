@@ -8,7 +8,7 @@
     "has_pages": false,
     "pages_url": "",
     "default_branch": "main",
-    "pushed_at": "2026-12-24T16:48:17Z",
+    "pushed_at": "2026-12-25T14:29:51Z",
     "topics": [
       "borrow-checker",
       "compiler",
@@ -91,7 +91,7 @@
     "has_pages": true,
     "pages_url": "https://let-s-code-india.github.io/",
     "default_branch": "main",
-    "pushed_at": "2026-12-25T05:58:06Z",
+    "pushed_at": "2026-12-25T13:44:25Z",
     "topics": [],
     "stargazers_count": 2,
     "fork": false,
@@ -176,7 +176,7 @@
       "ui-ux-design",
       "web-development"
     ],
-    "stargazers_count": 0,
+    "stargazers_count": 1,
     "fork": false,
     "archived": false
   }
